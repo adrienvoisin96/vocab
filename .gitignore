@@ -1,0 +1,5 @@
+*.apkg
+*.anki2*
+vocab-*.json
+node_modules/
+*.zip
